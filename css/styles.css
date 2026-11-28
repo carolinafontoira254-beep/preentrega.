@@ -4,6 +4,7 @@
 * { 
     margin: 0;
     padding: 0; }
+    /* Mobile*/
 body {
     background-color: #E0E0E0;
     color: #000000;
@@ -15,13 +16,15 @@ body {
 h1 {
     font-family: "Lexend Zetta", sans-serif;
     color: #000000;
-    font-size: 50px;
+    font-size: 30px;
     font-weight: 150;
+    margin: 7px
 }
 
 a {
     text-decoration: none;
     color: #000000;
+    font-size: 20px;
 }
 
 
@@ -30,8 +33,9 @@ a {
 h2 {
    font-family: "Playwrite IT Trad", cursive;
     color: #000000;
-    font-size: 40px;
+    font-size: 25px;
     font-weight: 300;
+    text-align: center;
 }
 
 /* estilos */
@@ -40,7 +44,8 @@ h3,
 p {
     font-family: 'Inter Regular', sans-serif;
     color: #000000;
-    
+        padding: 10px;
+    text-align: center;
 }
 
 h3 {
@@ -54,7 +59,95 @@ h3 {
 /*box model*/
 
 /*flexbox*/
-/*header*/
+/*empieza la diferencia*/
+header {
+     display: flex;
+     flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 15px 30px;
+
+}
+
+header nav ul {
+    text-decoration: none;
+    list-style: none;     
+    display: flex;
+    gap: 15px;
+    margin: 7px
+}
+    
+.bannerindex img{
+   width: 100%;
+
+}
+.cardsindex {
+   display: grid;
+    grid-template-columns: 1fr;
+    gap: 55px;
+    padding: 30px;
+    text-align: center;
+        grid-template-areas:
+        "dijes"
+        "llaveros"
+        "mates"
+        "mascotas";
+}
+
+.cardsindex article {
+    border: solid 1px black;
+    border-radius: 15px;
+    padding: 10px;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+    .cardsindex article img {
+    
+    object-fit: cover;
+    display: ruby;
+        width: 370px;
+}
+
+
+.cardsindex article figcaption {
+    font-size: 16px;
+    text-align: left;
+    margin: 10px 0 0;
+    overflow-wrap: break-word;
+}
+/* Archivo productos */
+.cardsproductos article img {
+    width: 100%;
+
+    object-fit: cover;
+    display: block;
+    }
+.cardsproductos {
+     display: flex;
+     flex-direction: column;
+    justify-content: space-around;
+    gap: 15px;
+
+}
+.cardsproductos article {
+    border: solid 1px black;
+    border-radius: 15PX;
+    padding: 15px;
+
+
+}
+.sectioncardsproductos h2{
+   text-align: center;
+ margin: 0 0 20px 0;
+}
+.sectioncardsproductos {
+   padding: 15px;
+
+}
+
+/* desktop*/
+@media (min-width: 1024px){
 header {
      display: flex;
      flex-direction: row;
@@ -72,31 +165,55 @@ header nav ul {
     
 /* archivo index */
 }
+h1 {
+    font-family: "Lexend Zetta", sans-serif;
+    color: #000000;
+    font-size: 50px;
+    font-weight: 150;
+}
 .bannerindex img{
    width: 100%;
+}
 
+
+h2 {
+   font-family: "Playwrite IT Trad", cursive;
+    color: #000000;
+    font-size: 40px;
+    font-weight: 300;
 }
+
 .cardsindex {
-     display: flex;
-     flex-direction: row;
-    justify-content: space-around;
-    gap: 30px;
-    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 10px;
+    
 }
+
 .cardsindex article {
     border: solid 1px black;
-    border-radius: 15PX;
-    padding: 15px;
-
-
-
+    border-radius: 15px;
+    padding: 10px;
+    min-width: 0;
+    box-sizing: border-box;
 }
-.cardsindex article img {
+
+    .cardsindex article img {
     width: 100%;
-    height: 250px;
+    height: 220px;
     object-fit: cover;
+    min-height: 400px;
     display: block;
-    }
+}
+
+
+.cardsindex article figcaption {
+    font-size: 16px;
+    text-align: left;
+    margin: 10px 0 0;
+    overflow-wrap: break-word;
+}
 /* Archivo productos */
 .cardsproductos article img {
     width: 100%;
@@ -125,4 +242,5 @@ header nav ul {
 .sectioncardsproductos {
    padding: 15px;
 
+}
 }
